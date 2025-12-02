@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mountain Explorer - Горный туризм</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/logo.png">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <i class="fas fa-mountain"></i>
+                <span>Mountain<span class="logo-highlight">Explorer</span></span>
+            </a>
+            
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="active">Главная</a></li>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#tours">Туры</a></li>
+                <li><a href="#gallery">Галерея</a></li>
+                <li><a href="#equipment">Снаряжение</a></li>
+                <li><a href="#contact">Контакты</a></li>
+                <li><a href="#" class="btn-nav">Забронировать</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Герой-секция -->
+    <section class="hero" id="home">
+        <div class="hero-overlay">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Покорите вершины вместе с нами</h1>
+                    <p>Профессиональные горные туры по самым живописным маршрутам России и мира</p>
+                    <div class="hero-buttons">
+                        <a href="#tours" class="btn btn-primary">Выбрать тур</a>
+                        <a href="#contact" class="btn btn-secondary">Консультация</a>
+                    </div>
+                </div>
+                
+                <div class="hero-features">
+                    <div class="feature">
+                        <i class="fas fa-calendar-alt"></i>
+                        <h3>Круглый год</h3>
+                        <p>Туры в любое время года</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-users"></i>
+                        <h3>Группы 6-12 чел</h3>
+                        <p>Индивидуальный подход</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Безопасность</h3>
+                        <p>Лицензированные гиды</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-star"></i>
+                        <h3>Опыт 10+ лет</h3>
+                        <p>Более 500 довольных клиентов</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- О нас -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">О нашей компании</h2>
+                <p class="section-subtitle">Более 10 лет мы открываем горы для наших клиентов</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Наша философия</h3>
+                    <p>Мы верим, что горы меняют людей. Они учат нас стойкости, показывают настоящую красоту природы и помогают найти гармонию. Наша миссия - сделать горный туризм доступным, безопасным и незабываемым для каждого.</p>
+                    
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h4>120+</h4>
+                            <p>Проведенных туров</p>
+                        </div>
+                        <div class="stat">
+                            <h4>500+</h4>
+                            <p>Довольных туристов</p>
+                        </div>
+                        <div class="stat">
+                            <h4>15</h4>
+                            <p>Профессиональных гидов</p>
+                        </div>
+                        <div class="stat">
+                            <h4>98%</h4>
+                            <p>Успешных восхождений</p>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-primary">Присоединиться</a>
+                </div>
+                
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Горный пейзаж">
+                    <div class="experience-badge">
+                        <span>10+ лет</span>
+                        <p>опыта в горном туризме</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Популярные туры -->
+    <section class="tours-section" id="tours">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Популярные туры</h2>
+                <p class="section-subtitle">Выберите свое следующее приключение</p>
+            </div>
+            
+            <div class="tours-filter">
+                <button class="filter-btn active" data-filter="all">Все</button>
+                <button class="filter-btn" data-filter="beginner">Для начинающих</button>
+                <button class="filter-btn" data-filter="advanced">Продвинутые</button>
+                <button class="filter-btn" data-filter="winter">Зимние</button>
+            </div>
+            
+            <div class="tours-grid">
+                <!-- Тур 1 -->
+                <div class="tour-card" data-category="beginner">
+                    <div class="tour-image">
+                        <img src="https://images.unsplash.com/photo-1536152471326-6427c46f2e8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Эльбрус">
+                        <span class="tour-difficulty beginner">Новичок</span>
+                    </div>
+                    <div class="tour-info">
+                        <h3>Эльбрус. Южный склон</h3>
+                        <p class="tour-description">Идеальный маршрут для первого восхождения на высочайшую вершину Европы</p>
+                        
+                        <div class="tour-details">
+                            <div class="detail">
+                                <i class="fas fa-calendar"></i>
+                                <span>7 дней</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-mountain"></i>
+                                <span>5642 м</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-user-friends"></i>
+                                <span>6-12 чел</span>
+                            </div>
+                        </div>
+                        
+                        <div class="tour-price">
+                            <span class="price">от 45 000 ₽</span>
+                            <a href="#" class="btn btn-outline">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Тур 2 -->
+                <div class="tour-card" data-category="advanced">
+                    <div class="tour-image">
+                        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Альпы">
+                        <span class="tour-difficulty advanced">Продвинутый</span>
+                    </div>
+                    <div class="tour-info">
+                        <h3>Альпийские вершины</h3>
+                        <p class="tour-description">Комбинированный тур по самым живописным маршрутам Швейцарских Альп</p>
+                        
+                        <div class="tour-details">
+                            <div class="detail">
+                                <i class="fas fa-calendar"></i>
+                                <span>10 дней</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-mountain"></i>
+                                <span>4000+ м</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-user-friends"></i>
+                                <span>4-8 чел</span>
+                            </div>
+                        </div>
+                        
+                        <div class="tour-price">
+                            <span class="price">от 120 000 ₽</span>
+                            <a href="#" class="btn btn-outline">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Тур 3 -->
+                <div class="tour-card" data-category="winter">
+                    <div class="tour-image">
+                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Зимний тур">
+                        <span class="tour-difficulty beginner">Новичок</span>
+                    </div>
+                    <div class="tour-info">
+                        <h3>Зимний Кавказ</h3>
+                        <p class="tour-description">Снегоступы, зимние пейзажи и уютные горные приюты</p>
+                        
+                        <div class="tour-details">
+                            <div class="detail">
+                                <i class="fas fa-calendar"></i>
+                                <span>5 дней</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-mountain"></i>
+                                <span>3000 м</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-user-friends"></i>
+                                <span>8-15 чел</span>
+                            </div>
+                        </div>
+                        
+                        <div class="tour-price">
+                            <span class="price">от 28 000 ₽</span>
+                            <a href="#" class="btn btn-outline">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Тур 4 -->
+                <div class="tour-card" data-category="advanced">
+                    <div class="tour-image">
+                        <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Алтай">
+                        <span class="tour-difficulty advanced">Продвинутый</span>
+                    </div>
+                    <div class="tour-info">
+                        <h3>Алтайские белки</h3>
+                        <p class="tour-description">Экспедиция к самым отдаленным и красивым вершинам Алтая</p>
+                        
+                        <div class="tour-details">
+                            <div class="detail">
+                                <i class="fas fa-calendar"></i>
+                                <span>14 дней</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-mountain"></i>
+                                <span>4500 м</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-user-friends"></i>
+                                <span>4-6 чел</span>
+                            </div>
+                        </div>
+                        
+                        <div class="tour-price">
+                            <span class="price">от 85 000 ₽</span>
+                            <a href="#" class="btn btn-outline">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="#" class="btn btn-primary">Все туры <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Галерея -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Наша галерея</h2>
+                <p class="section-subtitle">Моменты из наших путешествий</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Горы">
+                    <div class="gallery-overlay">
+                        <h4>Вершина успеха</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?ixlib=rb-4.0.3&auto=format&fit=crop&w-600&q=80" alt="Зима">
+                    <div class="gallery-overlay">
+                        <h4>Зимняя сказка</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Природа">
+                    <div class="gallery-overlay">
+                        <h4>Единение с природой</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1536152471326-6427c46f2e8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Восхождение">
+                    <div class="gallery-overlay">
+                        <h4>Командный дух</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Палатки">
+                    <div class="gallery-overlay">
+                        <h4>Ночлег в горах</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1501555088652-021faa106b9b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Закат">
+                    <div class="gallery-overlay">
+                        <h4>Горные закаты</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Снаряжение -->
+    <section class="equipment-section" id="equipment">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Снаряжение</h2>
+                <p class="section-subtitle">Что взять с собой в горы</p>
+            </div>
+            
+            <div class="equipment-content">
+                <div class="equipment-list">
+                    <div class="equipment-category">
+                        <h3><i class="fas fa-hiking"></i> Одежда и обувь</h3>
+                        <ul>
+                            <li>Термобелье (верх и низ)</li>
+                            <li>Флисовая кофта</li>
+                            <li>Мембранная куртка и штаны</li>
+                            <li>Трекинговая обувь (высокие ботинки)</li>
+                            <li>Теплая шапка и перчатки</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="equipment-category">
+                        <h3><i class="fas fa-campground"></i> Оборудование</h3>
+                        <ul>
+                            <li>Рюкзак 50-70 литров</li>
+                            <li>Спальник (комфорт -10°C)</li>
+                            <li>Трекинговые палки</li>
+                            <li>Газовая горелка и посуда</li>
+                            <li>Фонарик и запасные батарейки</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="equipment-category">
+                        <h3><i class="fas fa-first-aid"></i> Медицина и прочее</h3>
+                        <ul>
+                            <li>Личная аптечка</li>
+                            <li>Солнцезащитный крем и очки</li>
+                            <li>Гигиенические принадлежности</li>
+                            <li>Документы и деньги</li>
+                            <li>Power bank для гаджетов</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="equipment-note">
+                    <div class="note-card">
+                        <i class="fas fa-info-circle"></i>
+                        <h3>Важно знать</h3>
+                        <p>Мы предоставляем основное групповое снаряжение (палатки, веревки, рации). Часть личного снаряжения можно арендовать у нас со скидкой.</p>
+                        <a href="#contact" class="btn btn-outline">Арендовать снаряжение</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Контакты</h2>
+                <p class="section-subtitle">Свяжитесь с нами для консультации</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Адрес</h4>
+                            <p>г. Новосибисрк, ул. Горная, д. 15</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Телефон</h4>
+                            <p>+7 (999) 123-45-67</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@mountain-explorer.ru</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Часы работы</h4>
+                            <p>Пн-Пт: 10:00 - 19:00</p>
+                            <p>Сб: 11:00 - 16:00</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <h4>Мы в соцсетях</h4>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-vk"></i></a>
+                            <a href="#"><i class="fab fa-telegram"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Заявка на тур</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Ваше имя" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Телефон" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email">
+                        </div>
+                        <div class="form-group">
+                            <select>
+                                <option value="" disabled selected>Выберите тур</option>
+                                <option value="elbrus">Эльбрус. Южный склон</option>
+                                <option value="alps">Альпийские вершины</option>
+                                <option value="winter">Зимний Кавказ</option>
+                                <option value="altai">Алтайские белки</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Ваше сообщение" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Отправить заявку</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="logo">
+                        <i class="fas fa-mountain"></i>
+                        <span>Mountain<span class="logo-highlight">Explorer</span></span>
+                    </div>
+                    <p>Профессиональные горные туры с 2012 года. Безопасность, комфорт и незабываемые впечатления.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Быстрые ссылки</h4>
+                    <ul>
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#tours">Туры</a></li>
+                        <li><a href="#gallery">Галерея</a></li>
+                        <li><a href="#equipment">Снаряжение</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Популярные туры</h4>
+                    <ul>
+                        <li><a href="#">Эльбрус с юга</a></li>
+                        <li><a href="#">Зимний Кавказ</a></li>
+                        <li><a href="#">Альпийские маршруты</a></li>
+                        <li><a href="#">Алтайские приключения</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Подписаться на новости</h4>
+                    <p>Получайте информацию о новых турах и акциях</p>
+                    <div class="newsletter">
+                        <input type="email" placeholder="Ваш email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2021 Mountain Explorer. Все права защищены.</p>
+                <p>Сайт создан в образовательных целях. Изображения: Unsplash.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
